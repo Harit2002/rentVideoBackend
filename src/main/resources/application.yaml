@@ -19,3 +19,7 @@ spring:
 
 server:
   port: 8080
+
+jwt:
+  secret: jwt_builder_secret_key_harit_crio
+  expiration-ms: 86400000
